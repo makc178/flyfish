@@ -289,7 +289,7 @@ select[data-bz]{width:100%;margin-top:4px;background:transparent;color:var(--tx)
 .pl.shpl{width:100%;background:none;border:0;border-bottom:1px solid var(--ln);color:inherit;text-align:left}.pl.shpl:last-child{border-bottom:0}
 .shpdfbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60}.shpdfs{position:fixed;left:16px;right:16px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:61;padding:18px;max-width:420px;margin:0 auto;background:#1B2F38!important}
 .rph img{max-width:100%;object-fit:contain}.rart.rlogo{padding:8% 10%;box-sizing:border-box}
-:root{--g-card:rgba(255,255,255,.07);--g-blur:blur(18px) saturate(140%);--g-border:1px solid rgba(255,255,255,.14);--g-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 8px 24px rgba(0,0,0,.25);--g-r:18px;--g-bar:rgba(19,35,43,.55);--g-bar-blur:blur(24px);--g-fb:rgba(19,35,43,.85);--g-b1:#2EC4B6;--g-b2:#5B8DB8;--g-bo:.18;--g-bb:120px}:root{--t-bg:rgba(19,35,43,.85);--t-blur:blur(24px) saturate(140%)}:root{--m-margin:16px;--m-card-gap:12px;--m-card-pad:16px;--m-hdr-h:56px;--m-title-fs:20px;--m-tap:44px;--m-label-min:11px;--m-bottom-pad:96px;}:root{--h-bg:rgba(19,35,43,.85);--h-blur:blur(24px) saturate(140%)}:root{--list-bottom-pad:96px}:root{--hb-size:40px;--hb-top:12px;--hb-right:16px;--hb-bg:rgba(15,30,35,.72);--hb-blur:blur(12px);--hb-icon-size:20px;--hb-icon:#9FB3BE;--hb-z:25;--hb-reserve:56px}:root{--ui-font:-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', Inter, system-ui, sans-serif}
+:root{--g-card:rgba(255,255,255,.07);--g-blur:blur(18px) saturate(140%);--g-border:1px solid rgba(255,255,255,.14);--g-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 8px 24px rgba(0,0,0,.25);--g-r:18px;--g-bar:rgba(19,35,43,.55);--g-bar-blur:blur(24px);--g-fb:rgba(19,35,43,.85);--g-b1:#2EC4B6;--g-b2:#5B8DB8;--g-bo:.18;--g-bb:120px}:root{--t-bg:rgba(19,35,43,.85);--t-blur:blur(24px) saturate(140%)}:root{--m-margin:16px;--m-card-gap:12px;--m-card-pad:16px;--m-hdr-h:56px;--m-title-fs:20px;--m-tap:44px;--m-label-min:11px;--m-bottom-pad:96px;}:root{--h-bg:rgba(19,35,43,.85);--h-blur:blur(24px) saturate(140%)}:root{--list-bottom-pad:96px}:root{--hb-size:44px;--hb-top:12px;--hb-right:16px;--hb-bg:rgba(15,30,35,.72);--hb-blur:blur(12px);--hb-icon-size:20px;--hb-icon:#9FB3BE;--hb-z:25;--hb-reserve:56px}:root{--ui-font:-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', Inter, system-ui, sans-serif}
 .it,.card,.fsh,.tipc,.gcard{background:var(--g-card);-webkit-backdrop-filter:var(--g-blur);backdrop-filter:var(--g-blur);border:var(--g-border);box-shadow:var(--g-shadow);border-radius:var(--g-r)}
 .fsh{border-radius:var(--g-r) var(--g-r) 0 0}
 .tb,.ltop{background:var(--g-bar);-webkit-backdrop-filter:var(--g-bar-blur);backdrop-filter:var(--g-bar-blur);border:var(--g-border)}
@@ -750,5 +750,41 @@ html.xi-open{overflow:hidden}
 .xi-keys button{width:var(--xi-key);height:var(--xi-key);border-radius:50%;background:var(--xi-control);border:1px solid var(--xi-control-b);font-size:26px;font-weight:500;text-align:center}
 .xi-keys button.xi-e{visibility:hidden}
 .xi-keys button.xi-bs{background:none;border-color:transparent;font-size:22px;color:var(--xi-mut)}
-</style></head><body><div id="app"></div><script src="app.js?v=474cb58e45"></script><script src="updlog.js?v=b7cf000b" defer></script>
+/* ===== Аудит 01.12.2026 (п. 2, 5): цели нажатия ≥44 px; ландшафт телефона — шапка не липнет, нижняя панель компактнее ===== */
+.av:not(.big),.cb,.pill.plus,.rplus,.ltop .rplus,.ltop .segp .rplus,.ltop:has(.rplus) .rplus,.lhd .av,.lhd .plus,.hdr2 .av,.hdr2 .plus,body.scd .lhd .av,body.scd .lhd .plus{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-height:none!important}
+.av:not(.big),.cb,.pill.plus,.rplus{border-radius:22px}
+.seg button,.ltop .seg button,.cch,.fc,.ltop .fc,.mch{min-height:44px!important}
+.seg.full,.ltop .seg.full,.seg.full.lts{height:auto!important;border-radius:24px}
+.fbar,.ltop .fbar{height:auto!important;min-height:44px;padding-bottom:2px;box-sizing:content-box}
+.ltop:has(.rplus) .rplus{top:calc(env(safe-area-inset-top) + 14px)!important}
+body.scd .ltop:has(.rplus) .rplus{top:calc(env(safe-area-inset-top) + 6px)!important}
+.lw .ltop:has(.rplus) .rplus{right:calc(18px + 2px + 44px + 8px - 4px)!important}
+.seg.full button,.ltop .seg.full button{height:44px!important;min-height:44px!important;border-radius:22px!important}
+.lnk{min-width:44px!important}
+@media (orientation:landscape) and (max-height:500px){
+ .ltop,.ltop:has(.rplus){position:relative!important}
+ :root{--lgh-top:0px!important}
+ .fsbar{position:static}
+ .tb{height:48px;padding:2px;bottom:calc(6px + env(safe-area-inset-bottom))}
+ .tb button{flex-direction:row;gap:6px;min-height:44px;font-size:12px}
+ #app{padding-bottom:calc(48px + 6px + 14px + env(safe-area-inset-bottom))}
+ /* компактная шапка (как при прокрутке) всегда: заголовок в одну строку с кнопками */
+ .lhd,.lhd.hdr2{padding-top:calc(env(safe-area-inset-top) + 6px);min-height:44px;justify-content:flex-end}
+ .lhd .cnt,.hdr2 .eyb{display:none}
+ .hdr2 .hrow{height:44px}
+ .hdr2 .hcw{display:none}
+ .lhd .ltb{position:absolute;left:96px;right:96px;bottom:0;top:calc(env(safe-area-inset-top) + 6px);align-items:center;justify-content:center}
+ body:not(.scd) .ltop>.lhd.hdr2 .lt,body .ltop>.lhd.hdr2 .lt,.ltop>.lhd .lt{position:absolute!important;left:150px;right:150px;top:calc(env(safe-area-inset-top) + 6px);height:44px!important;margin:0;display:flex!important;align-items:center;justify-content:center;text-align:center;font-size:17px!important;font-weight:600!important;white-space:nowrap!important;overflow:hidden;color:#F2EDE3;letter-spacing:0}
+ .ltop{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px}
+ .ltop>.lhd{flex:0 0 100%;position:relative}
+ .ltop>.seg,.ltop>.segp{flex:1 1 300px;min-width:0;height:auto}
+ .ltop>.cchips{flex:0 0 100%;min-width:0;order:3}
+ .ltop>.fbar{flex:0 0 auto;order:2}
+ .ltop>.seg,.ltop>.segp{order:1}
+ .ltop:has(.rplus) .rplus,body.scd .ltop:has(.rplus) .rplus{top:calc(env(safe-area-inset-top) + 6px)!important}
+ .ltop .seg{height:auto}
+}
+</style></head><body><div id="app"></div><script src="app.js?v=ba66ff5af0"></script><script src="updlog.js?v=b7cf000b" defer></script>
 </body></html>
+
+
